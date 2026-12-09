@@ -39,7 +39,7 @@
     "License": "GPL-3.0-only",
     "Contributor": "miquelduranfrigola",
     "Incorporation Date": "2021-11-10",
-    "Last Packaging Date": "2025-11-14",
+    "Last Packaging Date": "2026-12-09",
     "Release": "v1.0.2",
     "S3": "https://ersilia-models-zipped.s3.eu-central-1.amazonaws.com/eos2hbd.zip",
     "DockerHub": "https://hub.docker.com/r/ersiliaos/eos2hbd",
@@ -50,10 +50,10 @@
     "Apptainer": "https://models-sif.s3.eu-north-1.amazonaws.com/eos2hbd_v1.sif",
     "Model Size": 276.0,
     "Environment Size": 6364.0,
-    "Image Size": 8326.04,
-    "Computational Performance 1": 37.82,
-    "Computational Performance 2": 57.47,
-    "Computational Performance 3": 60.92,
-    "Computational Performance 4": 125.98,
-    "Computational Performance 5": 442.77
+    "Image Size": 3232.11,
+    "Computational Performance 1": 37.05,
+    "Computational Performance 2": 22.37,
+    "Computational Performance 3": 23.57,
+    "Computational Performance 4": 93.55,
+    "Computational Performance 5": 396.71
 }
