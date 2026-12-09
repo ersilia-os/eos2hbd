@@ -3,7 +3,7 @@
 Estimates how readily a small molecule crosses a lipid membrane without a transporter, reported as a log10 permeability coefficient. Menichetti and colleagues sidestepped the scale of chemical space by coarse-graining molecules into Martini beads, then ran high-throughput simulations across a DOPC bilayer to build a permeability surface parameterised by bulk partitioning free energy and pKa, spanning over 500,000 compounds of 30 to 160 Da. Ersilia supplies a replicated version, a random forest fitted to 92,000 of those simulated compounds so predictions follow directly from structure.
 
 This model was incorporated on 2021-11-10.
-Last packaged on 2025-11-14.
+Last packaged on 2026-12-09.
 
 ## Information
 ### Identifiers
@@ -43,12 +43,12 @@ Below are the **Output Columns** of the model:
 ### Resource Consumption
 - **Model Size (Mb):** `276`
 - **Environment Size (Mb):** `6364`
-- **Image Size (Mb):** `8326.04`
+- **Image Size (Mb):** `3232.11`
 
 **Computational Performance (seconds):**
-- 10 inputs: `37.82`
-- 100 inputs: `60.92`
-- 10000 inputs: `442.77`
+- 10 inputs: `37.05`
+- 100 inputs: `23.57`
+- 10000 inputs: `396.71`
 
 ### References
 - **Source Code**: [https://pubs.acs.org/doi/full/10.1021/acscentsci.8b00718](https://pubs.acs.org/doi/full/10.1021/acscentsci.8b00718)
