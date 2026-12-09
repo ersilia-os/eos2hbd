@@ -47,6 +47,8 @@ if valid_smiles:
 
     # Load model
     mdl = joblib.load(os.path.join(checkpoints_dir, "RF_REG.joblib"))
+    # One thread, so trees are summed in a fixed order and outputs are identical run to run
+    mdl.n_jobs = 1
     for i, p in zip(idxs, mdl.predict(X)):
         preds[i] = p
 
