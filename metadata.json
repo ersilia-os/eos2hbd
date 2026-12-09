@@ -48,8 +48,8 @@
         "ARM64"
     ],
     "Apptainer": "https://models-sif.s3.eu-north-1.amazonaws.com/eos2hbd_v1.sif",
-    "Model Size": 241.0,
-    "Environment Size": 7765.0,
+    "Model Size": 276.0,
+    "Environment Size": 6364.0,
     "Image Size": 8326.04,
     "Computational Performance 1": 37.82,
     "Computational Performance 2": 57.47,
