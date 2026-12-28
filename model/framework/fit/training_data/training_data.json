@@ -1,0 +1,40 @@
+{
+  "eos_id": "eos2hbd",
+  "slug": "passive-permeability",
+  "task": "Annotation",
+  "subtask": "Property calculation or prediction",
+  "status": "extracted",
+  "caveat": "The values are simulated (coarse-grained Martini model, DOPC bilayer), not measured. Training covered only molecules of 26 to 155 Da (up to 10 heavy atoms) that map to one Martini bead, so predictions for drug-sized molecules are extrapolation.",
+  "licence_note": "Menichetti, Kanekal and Bereau computed the values and published them as supporting information of their ACS Central Science article (ACS AuthorChoice, non-commercial use). The structures are small molecules from the database the paper screened (GDB, compared there with ChEMBL).",
+  "label_origin": "computed",
+  "negatives": "none",
+  "training_subset": "full",
+  "data_match": "exact",
+  "endpoints": [
+    {
+      "name": "log10_permcoeff",
+      "status": "extracted",
+      "file": "data/log10_permcoeff.csv",
+      "n_rows": 91372,
+      "label_type": "continuous",
+      "label_rule": "log10 of the passive permeability coefficient P across a DOPC bilayer; unit not given in the paper (its diffusivity is in cm2/s, which implies cm/s)",
+      "n_excluded": 0,
+      "n_dropped": 1084,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/ersilia-os/eos2hbd/blob/59ecbd00fa9c0fd1cd42006f400cc95229e03d46/model/training/oc8b00718_si_002.txt",
+      "source_key": "columns 1 (SMILES) and 8 (log10 P)",
+      "dataset_url": "https://acs.figshare.com/articles/dataset/Drug_Membrane_Permeability_across_Chemical_Space/7560494",
+      "data_license": "LicenseRef-ACS-AuthorChoice-NC",
+      "data_license_source": "https://doi.org/10.1021/acscentsci.8b00718",
+      "data_license_basis": "paper-license",
+      "confidence": "high",
+      "evidence": "fit/training.ipynb (same code as model/training/training.ipynb in git) trains on every row with a number; the root of each of the 50 trees in RF_REG.joblib matches the mean and variance of its bootstrap draw of the stored values; the source file has the md5 of the publisher's file on figshare.",
+      "note": "A random forest of 50 trees fitted by Ersilia on all 91,372 rows; the 5-fold cross-validation only estimated the error, so there is no test set. The 1,084 rows dropped are zwitterions with NOT instead of a value. The values come from permeability surfaces computed in simulations and read at each molecule's predicted partition free energy and pKa, so many molecules share a value (3,460 distinct). The paper's second file, on molecules of two Martini beads, was not used. Descriptors: CheMeleon (eos9o72)."
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README, manifest.csv and coverage.csv)",
+    "collected": "October 2026",
+    "converted": "2026-12-28"
+  }
+}
